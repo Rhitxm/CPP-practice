@@ -44,3 +44,5 @@ int main() {
   a->animalSound();  // The dog says: bow wow
   return 0;
 }
+//OUTPUT
+//The dog says: bow wow
