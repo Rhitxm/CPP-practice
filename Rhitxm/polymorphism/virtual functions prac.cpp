@@ -46,3 +46,4 @@ int main() {
 }
 //OUTPUT
 //The dog says: bow wow
+//since virtual function is called, the child class is displyed
