@@ -24,3 +24,23 @@ int main() {
 
 
 //same code using virtual function
+class Animal {
+  public:
+    virtual void animalSound() {
+      cout << "The animal makes a sound\n";
+    }
+};
+
+class Dog : public Animal {
+  public:
+    void animalSound() override {
+      cout << "The dog says: bow wow\n";
+    }
+};
+
+int main() {
+  Dog myDog;
+  Animal* a = &myDog;
+  a->animalSound();  // The dog says: bow wow
+  return 0;
+}
