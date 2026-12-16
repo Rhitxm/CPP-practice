@@ -12,5 +12,10 @@ class Dog : public Animal {
       cout << "The dog says: bow wow\n";
     }
 };
-
+int main() {
+  Dog myDog;
+  Animal* a = &myDog;  // A pointer to the base class (Animal), pointing to a Dog
+  a->animalSound();    // animalSound() is not virtual, so this calls Animal's version
+  return 0;
+}
 
