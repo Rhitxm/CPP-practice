@@ -19,3 +19,6 @@ int main() {
   return 0;
 }
 //when virtual function is not made, even though the child class is called, the parent class is displayed
+
+
+//same code using virtual function
