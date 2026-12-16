@@ -18,6 +18,8 @@ int main() {
   a->animalSound();    // animalSound() is not virtual, so this calls Animal's version
   return 0;
 }
+//OUTPUT
+//The animal makes a sound
 //when virtual function is not made, even though the child class is called, the parent class is displayed
 
 
