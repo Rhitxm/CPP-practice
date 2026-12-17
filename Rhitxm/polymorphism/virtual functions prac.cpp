@@ -1,3 +1,4 @@
+//the child class is displayed only when virtual functions are called
 //code without virtual function
 class Animal {
   public:
