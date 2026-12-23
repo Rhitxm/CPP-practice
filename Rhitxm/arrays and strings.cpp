@@ -18,3 +18,7 @@ int main()
     cout<<"Smallest elemet in the array is: "<<smallest<<endl;
     return 0;
 }
+
+//OUTPUT
+// Largest element in the array is: 50
+// Smallest elemet in the array is: 3
