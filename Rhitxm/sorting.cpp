@@ -1,4 +1,4 @@
-//C++ program to find the largest element in an array using sorting
+//C++ program to find the second largest distinct element in an array using sorting
 #include <iostream>
 #include<vector>
 #include<algorithm>
@@ -22,3 +22,5 @@ int main()
     cout<<"The second largest element in the array is "<<secondLargest(arr);
     return 0;
 }
+/*OUTPUT
+23*/
