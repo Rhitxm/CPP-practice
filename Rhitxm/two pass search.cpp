@@ -28,3 +28,7 @@ int main()
 }
 /*OUTPUT
 94*/
+
+
+
+//C++ program to find the second largest distinct element in the array using only one traversal
