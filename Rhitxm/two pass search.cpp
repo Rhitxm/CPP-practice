@@ -1,4 +1,4 @@
-//C++ program to find the largest distinct element in the array using two traversals
+//C++ program to find the second largest distinct element in the array using two traversals
 #include <iostream>
 #include<vector>
 #include<algorithm>
