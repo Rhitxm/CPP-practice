@@ -25,3 +25,5 @@ int main()
     cout<<"The second largest element is "<<getSecondLargest(arr);
     return 0;
 }
+/*OUTPUT
+94*/
