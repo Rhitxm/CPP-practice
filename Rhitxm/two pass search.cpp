@@ -32,3 +32,38 @@ int main()
 
 
 //C++ program to find the second largest distinct element in the array using only one traversal
+#include <iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+int getSecondLargest(vector<int> &arr){
+    int n=arr.size();
+    int a=arr[0];
+    for(int i=1; i<n; i++){
+        a ^= arr[i];
+    }
+    if(a==1){
+        return -1;
+    }
+    
+    else{
+        int largest=-1, secondLargest=-1;
+        for(int i=0; i<n; i++){
+            if(arr[i]>largest){
+                secondLargest=largest;
+                largest=arr[i];
+            }
+            else if(arr[i]<largest && arr[i]>=secondLargest){
+                secondLargest=arr[i];
+            }
+        }
+        return secondLargest;
+    }
+    return 1;
+}
+int main() 
+{
+    vector<int> arr={4,4,4,4,4,4,4,4};
+    cout<<getSecondLargest(arr);
+    return 0;
+}
