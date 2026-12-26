@@ -67,3 +67,5 @@ int main()
     cout<<getSecondLargest(arr);
     return 0;
 }
+/*OUTPUT
+*/
