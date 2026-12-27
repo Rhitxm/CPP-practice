@@ -148,3 +148,6 @@ int main()
     }
     return 0;
 }
+/*OUTPUT
+67 21 2 45 34 23 
+*/
