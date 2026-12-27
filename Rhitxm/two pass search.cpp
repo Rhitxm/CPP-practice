@@ -113,3 +113,14 @@ int main()
 /*OUTPUT
 -1
 */
+
+
+
+
+//Reverse an array in place
+/*The idea is to reverse the array in place using two pointers, swapping elements from opposite ends and moving towards the center.
+
+Initialize left = 0 and right = n - 1.
+While left < right, swap arr[left] and arr[right].
+Increment left and decrement right after each swap.
+*/
