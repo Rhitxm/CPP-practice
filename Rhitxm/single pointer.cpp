@@ -18,3 +18,6 @@ int main()
     }
     return 0;
 }
+/*OUTPUT
+6 5 4 1 2 32 45 23 
+*/
