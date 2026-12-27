@@ -1,3 +1,9 @@
+//C++ program to find the smallest and largest number in an array
+
+
+
+
+
 //C++ program to find the second largest distinct element in the array using two traversals
 #include <iostream>
 #include<vector>
