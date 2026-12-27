@@ -33,7 +33,8 @@ int main()
     return 0;
 }
 /*OUTPUT
-
+The largest number in the array is: 89
+The smallest number in the array is: 1
 */
 
 
