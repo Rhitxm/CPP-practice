@@ -1,5 +1,37 @@
 //C++ program to find the smallest and largest number in an array
-
+#include <iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+//largest number in the array
+int getLargest(vector<int> &arr){
+    int n=arr.size();
+    int largest=arr[0];
+    for(int i=0; i<n; i++){
+        if(arr[i]>largest){
+            largest=arr[i];
+        }
+    }
+    return largest;
+}
+//smallest number in the array
+int getSmallest(vector<int> &arr){
+    int n=arr.size();
+    int smallest=arr[0];
+    for(int i=0; i<n; i++){
+        if(arr[i]<smallest){
+            smallest=arr[i];
+        }
+    }
+    return smallest;
+}
+int main() 
+{
+    vector <int>arr={3, 45, 6, 89, 45, 1, 3, 2, 89};
+    cout << "The largest number in the array is: "<<getLargest(arr)<<endl;
+    cout<< "The smallest number in t he array is: "<<getSmallest(arr);
+    return 0;
+}
 
 
 
