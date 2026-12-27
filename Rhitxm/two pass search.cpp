@@ -32,6 +32,10 @@ int main()
     cout<< "The smallest number in t he array is: "<<getSmallest(arr);
     return 0;
 }
+/*OUTPUT
+
+*/
+
 
 
 
