@@ -124,3 +124,27 @@ Initialize left = 0 and right = n - 1.
 While left < right, swap arr[left] and arr[right].
 Increment left and decrement right after each swap.
 */
+#include <iostream>
+#include<vector>
+using namespace std;
+
+void reverseArray(vector<int> &arr){
+    //initializing right and left arrays
+    int left=0, right=arr.size()-1;
+    while(left<right){
+        //swapping the two arrays
+        swap(arr[left], arr[right]);
+        //incrementing the two arrays
+        left++;
+        right--;
+    }
+}
+int main() 
+{
+    vector<int>arr={23, 34, 45, 2, 21, 67};
+    reverseArray(arr);
+    for(int i=0; i<arr.size(); i++){
+        cout<<arr[i]<<" ";
+    }
+    return 0;
+}
