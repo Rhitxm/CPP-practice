@@ -30,3 +30,6 @@ int main()
     }
     return 0;
 }
+/*OUTPUT
+3 4 6 7 8 10 
+*/
