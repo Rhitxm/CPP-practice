@@ -22,4 +22,21 @@ int main()
 
 
 //check if an array is sorted or not using built in methods
-
+#include <iostream>
+#include <vector>
+#include<algorithm>
+using namespace std;
+bool sortedArray(vector<int> &arr){
+    return(is_sorted(arr.begin(), arr.end()));
+}
+int main() 
+{
+    vector<int> arr={10, 20, 30, 40, 50};
+    if(sortedArray(arr)){
+        cout<<"True";
+    }
+    else{
+        cout<<"False";
+    }
+    return 0;
+}
