@@ -47,3 +47,11 @@ int main()
 /*OUTPUT
 true
 */
+
+
+
+
+
+//recursive approach
+/*First check if the last two elements are in order, then recursively check the rest of the array. 
+The base case is when the array has zero or one element, which is always considered sorted.*/
