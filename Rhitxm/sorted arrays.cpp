@@ -5,3 +5,20 @@
 
 For every element we check if it is smaller than or equal to previous element or not. 
 At any point if we find previous element greater, we return false. */
+#include <iostream>
+#include<vector>
+using namespace std;
+bool isSorted(vector<int> &arr){
+    for(int i=0; i<arr.size(); i++){
+        if(arr[i-1]>arr[i]){
+            return false;
+        }
+    }
+    return true;
+}
+int main() 
+{
+    vector<int> arr={1, 2, 3, 8, 6};
+    cout<<(isSorted(arr)? "true\n" : "false\n");
+    return 0;
+}
