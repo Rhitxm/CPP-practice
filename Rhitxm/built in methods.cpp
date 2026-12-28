@@ -18,3 +18,8 @@ int main()
 /*OUTPUT
 5 4 2 12 21 34 23 
 */
+
+
+
+//check if an array is sorted or not using built in methods
+
