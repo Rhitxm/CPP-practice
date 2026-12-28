@@ -41,5 +41,5 @@ int main()
     return 0;
 }
 /*OUTPUT
-
+True
 */
