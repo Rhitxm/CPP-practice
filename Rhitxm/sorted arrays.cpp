@@ -22,3 +22,6 @@ int main()
     cout<<(isSorted(arr)? "true\n" : "false\n");
     return 0;
 }
+/*OUTPUT
+false
+*/
