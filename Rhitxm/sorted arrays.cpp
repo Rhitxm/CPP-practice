@@ -25,6 +25,8 @@ int main()
 /*OUTPUT
 false
 */
+
+
 #include <iostream>
 #include<vector>
 using namespace std;
@@ -42,3 +44,6 @@ int main()
     cout<<(isSorted(arr)? "true\n" : "false\n");
     return 0;
 }
+/*OUTPUT
+true
+*/
