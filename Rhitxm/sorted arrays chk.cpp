@@ -55,3 +55,26 @@ true
 //recursive approach
 /*First check if the last two elements are in order, then recursively check the rest of the array. 
 The base case is when the array has zero or one element, which is always considered sorted.*/
+#include <iostream>
+#include <vector>
+using namespace std;
+//this function isSortedHelper is used as a recursive function
+bool isSortedHelper(vector<int> &arr, int n){
+    if(n==0 || n==1){
+        return true;
+    }
+    return arr[n-1]>=arr[n-2] && isSortedHelper(arr, n-1);
+}
+//recursion call
+bool isSorted(vector<int> &arr){
+    return isSortedHelper(arr, arr.size());
+}
+int main() 
+{
+    vector<int> arr={10, 50, 30, 40};
+    cout<<(isSorted(arr) ? "true\n" : "false\n");
+    return 0;
+}
+/*OUTPUT
+
+*/
