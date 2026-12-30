@@ -31,5 +31,12 @@ int main()
 
 
 /*single traversal approach
+Since the array is sorted, all occurrences of an element would be consecutive. 
 
+We mainly need to check if the current element is same as the previous element or not. 
+
+Detailed Steps
+
+Loop through the array for i = 0 to n-1. At each index i, if arr[i] is different from arr[i-1], add it to the result.
+After the loop, the result contains the unique element.
 */
