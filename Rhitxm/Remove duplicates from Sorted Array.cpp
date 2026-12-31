@@ -40,3 +40,31 @@ Detailed Steps
 Loop through the array for i = 0 to n-1. At each index i, if arr[i] is different from arr[i-1], add it to the result.
 After the loop, the result contains the unique element.
 */
+#include <iostream>
+#include <vector>
+using namespace std;
+vector <int> removeDuplicates(vector <int>& arr){
+    //used to remove only consecutive duplicates
+    int n=arr.size();
+    if(n<=1){
+        return arr;
+    }
+    int idx=1;
+    vector <int> result;
+    result.push_back(arr[0]);
+    for(int i=1; i<n; i++){
+        if(arr[i]!=arr[i-1]){
+            result.push_back(arr[i]);
+        }
+    }
+    return result;
+}
+int main() 
+{
+    vector <int>arr={1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 6};
+    vector <int>result=removeDuplicates(arr);
+    for(int i=0; i<result.size(); i++){
+        cout<<result[i]<<" ";
+    }
+    return 0;
+}
