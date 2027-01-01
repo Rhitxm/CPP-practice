@@ -61,3 +61,6 @@ int main()
     cout<<boolalpha<<isPalindrome(s)<<endl;
     return 0;
 }
+/*OUTPUT
+true
+*/
