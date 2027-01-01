@@ -33,3 +33,11 @@ int main()
 /*OUTPUT
 true
 */
+
+
+//single variable approach
+/*Iterate from the beginning to the middle of the string.
+Compare the current character with its corresponding character from the end.
+If they differ, return false.
+If all pairs match, return true.
+*/
