@@ -41,3 +41,23 @@ Compare the current character with its corresponding character from the end.
 If they differ, return false.
 If all pairs match, return true.
 */
+#include <bits/stdc++.h>
+using namespace std;
+
+bool isPalindrome(string &s){
+    int len=s.length();
+
+    //iterating over the first half of the string
+    for(int i=0; i<len/2; i++){
+        if(s[i]!=s[len-i-1]){
+            return false;
+        }
+    }
+    return true;
+}
+int main() 
+{
+    string s="naman";
+    cout<<boolalpha<<isPalindrome(s)<<endl;
+    return 0;
+}
