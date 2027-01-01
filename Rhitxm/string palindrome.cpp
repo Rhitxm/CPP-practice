@@ -7,7 +7,7 @@ If they differ, return false.
 Otherwise, move both pointers towards the center.
 If all corresponding characters match, return true.
 */
-#include <bits/stdc++.h>
+#include <bits/stdc++.h> //this is a header file that contains all the standard header files recognised by the c++ compiler
 using namespace std;
 bool isPalindrome(string &s){
     //initialising two pointers one at the beginning in the left and other at the right
