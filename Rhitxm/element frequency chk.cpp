@@ -77,3 +77,24 @@ Use binary search to find the first occurrence of x.
 Use binary search again to find the last occurrence of x.
 If x is not present, return 0.
 Otherwise, the frequency is last - first + 1.*/
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int findFrequency(vector<int> arr, int x){
+    int count=0;
+    //count occurences of x
+    for(int i=0; i<arr.size(); i++){
+        if(arr[i]==x){
+            count++;
+        }
+    }
+    return count;
+}
+int main() 
+{
+    vector <int> arr={1, 2, 3, 2, 1};
+    int x=2;
+    cout<<findFrequency(arr, x)<<endl;
+    return 0;
+}
