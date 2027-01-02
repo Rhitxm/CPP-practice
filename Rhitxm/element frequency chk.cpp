@@ -45,3 +45,19 @@ int main()
 
 
 //using library functions
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int findFrequency(vector<int> arr, int n){
+    //count occurences of x using stl function
+    return count(arr.begin(), arr.end(), n);
+}
+int main() 
+{
+    vector<int> arr={1, 2, 3, 2, 1};
+    int x=2;
+    cout<<findFrequency(arr, x)<<endl;
+    return 0;
+}
