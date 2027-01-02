@@ -64,3 +64,16 @@ int main()
 /*OUTPUT
 2
 */    
+
+
+
+//using sorted array
+/*Frequency in Sorted Array - O(log n) Time and O(1) Space
+The idea is to use binary search to find the first and last occurrence of x in the sorted array, and use their positions to calculate its frequency.
+
+Working of Approach:
+
+Use binary search to find the first occurrence of x.
+Use binary search again to find the last occurrence of x.
+If x is not present, return 0.
+Otherwise, the frequency is last - first + 1.*/
