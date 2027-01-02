@@ -40,3 +40,8 @@ int main()
 /*OUTPUT
 2
 */
+
+
+
+
+//using library functions
