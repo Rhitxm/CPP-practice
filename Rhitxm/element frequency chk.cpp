@@ -37,3 +37,6 @@ int main()
     cout<<findFrequency(arr, x)<<endl;
     return 0;
 }
+/*OUTPUT
+2
+*/
